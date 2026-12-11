@@ -385,11 +385,20 @@ export const capabilities = [
 
 export const newsItems = [
   {
+    title:
+      "Before Frankfurt: the compliance file a January buyer will ask to see",
+    date: "2026-12-11",
+    excerpt:
+      "Four European trade fairs open inside one month. Great Britain now accepts CE indefinitely, but EU buyers will still ask for a GPSR responsible person, a model-specific test report and a Declaration of Conformity. What to have ready before the holiday shutdown.",
+    featured: true,
+    image: "/assets/news-before-frankfurt.jpg",
+    href: "/news/before-frankfurt-compliance-file"
+  },
+  {
     title: "Pet Exports to the U.S. Turned Positive. The Price Didn't.",
     date: "2026-09-25",
     excerpt:
       "August customs data gave pet exports their first positive U.S. month under the new tariff structure, with volume up 29.6% and the average export price down 10.0%. What the split means for quoting and order timing.",
-    featured: true,
     image: "/assets/news-pet-exports-price.jpg",
     href: "/news/pet-exports-us-tariff-price"
   },

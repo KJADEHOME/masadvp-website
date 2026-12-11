@@ -4,7 +4,7 @@ const pageUpdated = {
   "": "2026-09-20",
   "/about": "2026-09-20",
   "/products": "2026-09-20",
-  "/news": "2026-09-25",
+  "/news": "2026-12-11",
   "/contact": "2026-09-20",
   "/privacy-policy": "2026-09-20"
 };
@@ -22,6 +22,7 @@ export default function sitemap() {
     "/about",
     "/products",
     "/news",
+    "/news/before-frankfurt-compliance-file",
     "/news/pet-subscription-economy",
     "/news/pet-exports-us-tariff-price",
     "/news/china-supplier-verification",
